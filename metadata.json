@@ -1,0 +1,6 @@
+{
+  "name": "Plataforma Integrada de Planejamento Docente · SSN/UFF",
+  "description": "Plataforma unificada de gestão do Mapa de Produção Docente e Planejamento Acadêmico (Grade, Ensalamento, Afastamentos e Fila de Optativas) do Departamento de Serviço Social de Niterói (SSN/UFF).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
